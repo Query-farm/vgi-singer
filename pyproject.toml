@@ -1,6 +1,6 @@
 [project]
 name = "vgi-singer-worker"
-version = "0.2.0"
+version = "0.2.1"
 description = "Run any Singer tap from DuckDB and query its streams as typed tables (a Query.Farm VGI worker)."
 readme = "README.md"
 license = "0BSD"
